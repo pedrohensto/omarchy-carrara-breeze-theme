@@ -44,11 +44,19 @@ type, variable and function captures.
 - A violet accent matched visually to Carrara's stream.
 - A pure-black terminal with Moonfly ANSI colors and light grey text.
 - Neovim, Helix, btop and other supported apps generated from `colors.toml`.
-- Breeze Dark icons, where installed; `breeze-icons` supplies these on Arch.
+- On Omarchy 4.6, Papercraft and Arcade app icons use Carrara violet, lilac
+  details and charcoal surfaces. Pick either set under **Appearance > Icons**.
+- Qt window frames and floating titlebars use Breeze charcoal. Boot, login
+  and shutdown use the same charcoal and violet as the lock screen.
 - An original, understated geometric wallpaper, with its editable SVG source.
 
 The theme uses Omarchy's normal Hyprland desktop. No KDE session, tiling script,
 font, editor extension or executable hook is installed.
+
+![Folio, Alacritty, Firefox, ChatGPT, Spotify and Steam in Papercraft (top) and Arcade (bottom)](docs/app-icons.png)
+
+Both rows use the same Carrara Breeze palette. Omarchy 4.5 still reads
+`icons.theme` to select Breeze Dark where `breeze-icons` is installed.
 
 ## Fidelity and local options
 
@@ -68,21 +76,25 @@ optional original Moonfly companion, CodeDark and C Treesitter highlighting.
 It also uses optional 90% terminal background opacity. Window geometry and font
 sizes in the screenshot are local presentation settings.
 
-See [References](docs/REFERENCES.md) for verified sources and the remaining
-visual approximations. Tested on Omarchy 4.5.0-3.
+See [References](docs/REFERENCES.md) for the visual sources. The desktop
+screenshot is from Omarchy 4.5.0-3. The icon preview was rendered with
+Omarchy 4.6.0-1.
 
 ## Customize
 
-Edit `colors.toml` for terminal/editor colors and `shell.toml` for shell surfaces,
-then reapply the theme. User terminal font and padding preferences remain in
-the terminal's own configuration.
+Edit `colors.toml` for the terminal and editor palette. Its `icon_*` entries
+control app icon details and its `splash_*` entries control boot and login
+colors. The main icon gradient and the login logo both follow `accent`.
+Edit `shell.toml` for shell surfaces, then reapply the theme. User terminal
+font and padding preferences remain in the terminal's own configuration.
 
 ## Credits and license
 
 - Carrara Software: visual inspiration and public Neovim configuration.
 - KDE Breeze: desktop color references.
 - [vim-moonfly-colors](https://github.com/bluz71/vim-moonfly-colors): ANSI and editor palette (MIT).
-- Omarchy: shell template and theme generation (MIT).
+- Omarchy: shell template, theme generation, and the Papercraft and Arcade
+  artwork shown in the icon preview (MIT).
 - Wallpaper and theme integration: Pedro Henrique Santos Moreira.
 
 MIT; see [LICENSE](LICENSE). This project is not affiliated with or endorsed by

@@ -8,10 +8,12 @@ selection = "#323437"
 selection_foreground = "#eeeeee"
 muted = "#626262"
 
+# The terminal canvas stays black. Qt windows and floating titlebars use
+# the Breeze window and header colors respectively.
 background = "#000000"
-dark_background = "#121212"
+dark_background = "#202326"
 darker_background = "#080808"
-lighter_background = "#323437"
+lighter_background = "#292c30"
 
 foreground = "#bdbdbd"
 dark_foreground = "#808080"
@@ -36,3 +38,19 @@ bright_magenta = "#ae81ff"
 
 hyprland_active_border = "#9b7ac4"
 hyprland_inactive_border = "#3b3d43"
+
+# Omarchy 4.6 app icons. The main gradient starts at accent. Use the
+# shell's hover lilac for secondary marks and its charcoal for dark bodies.
+icon_mark = "#b59ad7"
+icon_body = "#202326"
+icon_paper = "#eff0f1"
+icon_edge = "#818384"
+icon_ink = "#51565c"
+icon_shadow = "#111215"
+icon_red = "#da4453"
+
+# Boot, login and shutdown share the lock screen's colors. The logo
+# inherits accent from the desktop palette.
+splash_background = "#202326"
+splash_foreground = "#fcfcfc"
+splash_error = "#da4453"
