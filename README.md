@@ -19,25 +19,6 @@ Then select **Carrara Breeze** in the theme picker (`Super + Ctrl + T`), or run:
 omarchy theme set "Carrara Breeze"
 ```
 
-### Original Moonfly in Neovim
-
-To use Carrara's actual Neovim colorscheme and CodeDark status line, install
-the optional [LazyVim companion](extras/zz-carrara-breeze.lua):
-
-```bash
-curl --fail --location --create-dirs \
-  https://raw.githubusercontent.com/pedrohensto/omarchy-carrara-breeze-theme/main/extras/zz-carrara-breeze.lua \
-  --output ~/.config/nvim/lua/plugins/zz-carrara-breeze.lua
-```
-
-Restart Neovim. Lazy installs the original `bluz71/vim-moonfly-colors` plugin.
-The companion selects Moonfly without italics, with a transparent background,
-and the CodeDark lualine theme only while Carrara Breeze is active. Its status
-line keeps a continuous background even with local transparency hooks. Switching
-Omarchy themes restores the normal theme behavior. Existing keymaps and editor
-tools are retained. Enable Treesitter for the language you edit for proper
-type, variable and function captures.
-
 ## Appearance
 
 - Charcoal shell surfaces based on KDE Breeze Dark's Plasma 6.6.4 palette.
@@ -60,21 +41,13 @@ Both rows use the same Carrara Breeze palette. Omarchy 4.5 still reads
 
 ## Fidelity and local options
 
-This is an adaptation, not Carrara's exported desktop configuration. His current
-public Neovim configuration uses **Moonfly** with no italics and a transparent
-background, plus **CodeDark** for lualine. The distributed theme uses Omarchy's
-generated Aether colorscheme with Moonfly colors unless the optional companion
-above is installed. The companion uses Moonfly's original highlight groups.
+The preview shows Alacritty and Neovim in a real Omarchy session. Omarchy
+generates the Aether colorscheme shown in the editor from this theme's
+`colors.toml`. The window sizes and font sizes are local settings.
 
-Omarchy strips Lua and terminal configuration overrides when installing a theme
-from a repository. Therefore the published theme keeps to `colors.toml`,
-`shell.toml`, icons and backgrounds. Optional exact Moonfly/CodeDark and compact
-window settings are documented in [Local options](docs/LOCAL-OPTIONS.md).
-
-The preview shows a real Omarchy session with Alacritty and Neovim using the
-optional original Moonfly companion, CodeDark and C Treesitter highlighting.
-It also uses optional 90% terminal background opacity. Window geometry and font
-sizes in the screenshot are local presentation settings.
+Carrara's own Neovim setup uses Moonfly with a transparent background and
+CodeDark for lualine. For that editor setup, compact window gaps or terminal
+translucency, see [Local options](docs/LOCAL-OPTIONS.md).
 
 See [References](docs/REFERENCES.md) for the visual sources. The desktop
 screenshot is from Omarchy 4.5.0-3. The icon preview was rendered with

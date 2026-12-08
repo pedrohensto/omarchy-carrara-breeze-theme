@@ -10,35 +10,9 @@ plugin manager with `bluz71/vim-moonfly-colors`, set
 `vim.g.moonflyItalics = false` and `vim.g.moonflyTransparent = true` before
 loading `moonfly`, and select `codedark` in lualine.
 
-The ready-to-use companion is [extras/zz-carrara-breeze.lua](../extras/zz-carrara-breeze.lua).
-The installation command in the main README copies it into LazyVim's personal
-plugin directory. It applies only while this Omarchy theme is selected and
-also handles Omarchy's colorscheme reloads. Remove that one file to uninstall
-the companion. The theme's normal palette continues to work without it.
-
-For LazyVim, the relevant plugin specification is:
-
-```lua
-return {
-  {
-    "bluz71/vim-moonfly-colors",
-    name = "moonfly",
-    lazy = false,
-    priority = 1000,
-    init = function()
-      vim.g.moonflyItalics = false
-      vim.g.moonflyTransparent = true
-    end,
-  },
-  { "LazyVim/LazyVim", opts = { colorscheme = "moonfly" } },
-  { "nvim-lualine/lualine.nvim", opts = { options = { theme = "codedark" } } },
-}
-```
-
-This is a personal editor configuration, independent of the published palette.
-Omarchy's current theme specification and other local lualine overrides may
-take precedence; reconcile those with your configuration. It is not necessary
-to copy Carrara's complete editor setup.
+These settings apply across themes if you enable them in your personal editor
+configuration. See the [Moonfly setup guide](https://github.com/bluz71/vim-moonfly-colors#installation)
+for plugin manager instructions.
 
 ## Compact Hyprland geometry
 
@@ -56,9 +30,9 @@ your preferred layout and keybindings.
 
 ## Light terminal translucency
 
-The preview uses 90% native background opacity (10% transparency). The terminal
-text stays fully opaque, and Moonfly's transparent background lets the wallpaper
-show through the editor. CodeDark's statusline keeps its own continuous surface.
+For a hint of wallpaper behind the terminal, set its background opacity to
+90%. Text stays fully opaque. With Moonfly's transparent background enabled,
+the wallpaper also shows through the editor.
 
 Set the relevant option in your terminal's personal configuration:
 
