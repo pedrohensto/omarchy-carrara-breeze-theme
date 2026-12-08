@@ -23,13 +23,15 @@ omarchy theme set "Carrara Breeze"
 
 - Charcoal shell surfaces based on KDE Breeze Dark's Plasma 6.6.4 palette.
 - A violet accent matched visually to Carrara's stream.
-- A pure-black terminal with Moonfly ANSI colors and light grey text.
+- A pure-black terminal with Moonfly's chromatic ANSI colors and brighter
+  neutral text for reading code.
 - Neovim, Helix, btop and other supported apps generated from `colors.toml`.
 - On Omarchy 4.6, Papercraft and Arcade app icons use Carrara violet, lilac
   details and charcoal surfaces. Pick either set under **Appearance > Icons**.
 - Qt window frames and floating titlebars use Breeze charcoal. Boot, login
   and shutdown use the same charcoal and violet as the lock screen.
-- An original, understated geometric wallpaper, with its editable SVG source.
+- Two 3840×2400 orientations of the same geometric wallpaper. Run
+  `omarchy theme bg next` to put the violet diagonal on the opposite side.
 
 The theme uses Omarchy's normal Hyprland desktop. No KDE session, tiling script,
 font, editor extension or executable hook is installed.
@@ -44,6 +46,12 @@ Both rows use the same Carrara Breeze palette. Omarchy 4.5 still reads
 The preview shows Alacritty and Neovim in a real Omarchy session. Omarchy
 generates the Aether colorscheme shown in the editor from this theme's
 `colors.toml`. The window sizes and font sizes are local settings.
+
+With Tree-sitter active, Aether shows function declarations in blue, strings
+in green and numeric literals in orange. The neutral shades keep comments and
+brackets visible against the black editor background. See
+[Tree-sitter highlighting](docs/LOCAL-OPTIONS.md#tree-sitter-highlighting) to
+check a token in your own buffer.
 
 Carrara's own Neovim setup uses Moonfly with a transparent background and
 CodeDark for lualine. For that editor setup, compact window gaps or terminal

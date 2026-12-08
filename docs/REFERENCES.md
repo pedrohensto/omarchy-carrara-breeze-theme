@@ -57,3 +57,8 @@ match the visible terminal. ANSI black follows that background, as Omarchy's
 generator requires. The desktop violet accent is kept separate from Moonfly's
 magenta and purple syntax colors. The terminal's actual Carrara profile remains
 unverified; using Moonfly's terminal palette here is a design choice.
+
+Carrara Breeze uses Moonfly's grey62 (`#9e9e9e`) for Aether comments and
+ANSI bright black. The primary foreground is `#eeeeee` because Aether blends
+it halfway toward the background for Tree-sitter brackets and delimiters.
+On the black canvas that produces `#777777`.

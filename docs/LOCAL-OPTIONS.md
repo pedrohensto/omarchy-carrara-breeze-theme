@@ -3,6 +3,26 @@
 These options are not applied by installing the theme. Omarchy regenerates
 terminal configuration and Lua from `colors.toml` for repository-installed themes.
 
+## Tree-sitter highlighting
+
+With Aether and the Python parser active, place the cursor on a token and run
+`:Inspect`. In `def total(qtd: float):`, the declaration keyword is violet
+(`@keyword.function`), the function name is blue (`@function`), and the
+parameter is cyan (`@variable.parameter`). Other languages can assign different
+captures. An attached language server can also supply a semantic token at the
+same position. `:Inspect` shows both layers.
+
+If the Tree-sitter section is missing, check the file type with `:set filetype?`.
+In an editor using nvim-treesitter, install the matching parser (for example,
+`:TSInstall python`), reopen the file and use `:InspectTree` to view the parse
+tree. Markdown code fences with a language label also need that language's
+parser to highlight the embedded code.
+
+Aether's comments have 7.84:1 contrast on black and 4.93:1 on its highlighted
+cursor line. Brackets have 4.69:1 on black and 2.95:1 on that line. If you
+prefer the black background on every code line, `:set cursorlineopt=number`
+keeps the cursor-line emphasis in the line-number column.
+
 ## Exact Moonfly and CodeDark in Neovim
 
 For the same editor colorscheme as Carrara, configure your existing Neovim
